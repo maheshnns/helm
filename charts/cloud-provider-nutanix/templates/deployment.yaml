@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
       - name: ccm
-        image: "nutanix/cloud-provider-nutanix:latest"
+        image: "nutanix/cloud-provider-nutanix:0.5.1
