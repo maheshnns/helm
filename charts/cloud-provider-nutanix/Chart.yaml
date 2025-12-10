@@ -1,4 +1,4 @@
 apiVersion: v2
 name: cloud-provider-nutanix
-version: 0.0.1
+version: test-20251210105346
 appVersion: "v0.0.0"
